@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rruuyellow 🍊</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff7e6;color:#5c3a00;padding-bottom:90px}
+header{background:linear-gradient(135deg,#ffd60a,#ff8c00);padding:35px 20px;text-align:center;border-radius:0 0 30px 30px;color:white}
+.card{background:white;margin:18px;padding:20px;border-radius:20px;box-shadow:0 4px 15px rgba(255,140,0,.18)}
+.btn{display:block;text-align:center;background:linear-gradient(135deg,#ffd60a,#ff8c00);color:white;text-decoration:none;padding:15px;border-radius:15px;font-weight:bold;margin-top:14px}
+.page{display:none}.page.active{display:block}
+nav{position:fixed;bottom:15px;left:15px;right:15px;background:white;border-radius:20px;display:flex;box-shadow:0 4px 20px rgba(0,0,0,.15);overflow:hidden}
+nav button{flex:1;border:0;background:white;padding:15px 5px;font-weight:bold;color:#999}
+nav button.active{color:#ff8c00;background:#fff1d6}
+.price{color:#ff8c00;font-weight:bold;font-size:20px;margin-top:8px}
+</style>
+</head>
+<body>
+<header><h1>🍊 rruuyellow :3</h1><p>custom design</p><p>slr kalo tidur & sekolah o_o</p></header>
+<div id="home" class="page active">
+<div class="card"><h2>welcome! 💛</h2><p style="margin-top:10px;line-height:1.6">halo, aku rruuyellow. aku buka custom design, cek katalognya yaa 🍊</p>
+<a class="btn" href="https://x.com/rruuyellow">𝕏 @rruuyellow</a></div>
+</div>
+<div id="katalog" class="page">
+<div class="card"><h2>🎨 custom design</h2><p style="margin-top:8px">design sesuai request kamu</p><p class="price">chat admin buat harga</p>
+<a class="btn" href="https://x.com/rruuyellow">Order via DM X</a></div>
+</div>
+<div id="admin" class="page">
+<div class="card"><h2>🍊 admin</h2><p style="margin-top:10px">mau order / nanya dulu? dm aja yaa, slr kalo tidur & sekolah o_o</p>
+<a class="btn" href="https://x.com/rruuyellow">DM @rruuyellow</a></div>
+</div>
+<nav>
+<button class="active" onclick="show('home',this)">🏠<br>Home</button>
+<button onclick="show('katalog',this)">🎨<br>Katalog</button>
+<button onclick="show('admin',this)">🍊<br>Admin</button>
+</nav>
+<script>
+function show(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo(0,0)}
+</script>
+</body>
+                    </html>
